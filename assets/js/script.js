@@ -1,4 +1,29 @@
+var isTouchDevice =
+  "ontouchstart" in window || navigator.maxTouchPoints > 0;
+
+(function initMobileNav() {
+  var hamburger = document.getElementById("navHamburger");
+  var navLinks = document.querySelector(".nav-links");
+  if (!hamburger || !navLinks) return;
+
+  hamburger.addEventListener("click", function () {
+    navLinks.classList.toggle("open");
+    hamburger.textContent = navLinks.classList.contains("open")
+      ? "\u2715"
+      : "\u2630";
+  });
+
+  document.addEventListener("click", function (e) {
+    if (!e.target.closest(".myspace-nav") && navLinks.classList.contains("open")) {
+      navLinks.classList.remove("open");
+      hamburger.textContent = "\u2630";
+    }
+  });
+})();
+
 (function initSparkles() {
+  if (isTouchDevice) return;
+
   var overlay = document.getElementById("sparkleOverlay");
   var colors = ["#fff", "#ffffff", "#cccccc", "#aaaaaa", "#888888"];
 
@@ -28,6 +53,8 @@
 })();
 
 (function initCursorTrail() {
+  if (isTouchDevice) return;
+
   var trails = [];
   var trailCount = 6;
 

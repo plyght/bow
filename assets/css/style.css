@@ -1351,3 +1351,229 @@ body::before {
   padding: 8px 0;
   letter-spacing: 10px;
 }
+
+.nav-hamburger {
+  display: none;
+  background: none;
+  border: 1px solid #2a2a2a;
+  color: #666666;
+  font-size: 18px;
+  padding: 4px 10px;
+  cursor: crosshair;
+  transition: all 0.2s;
+  line-height: 1;
+}
+
+.nav-hamburger:hover {
+  border-color: #444444;
+  color: #ffffff;
+}
+
+.find-elsewhere-box {
+  margin-bottom: 10px;
+}
+
+/* ========== RESPONSIVE: TABLET ========== */
+
+@media (max-width: 768px) {
+  html {
+    cursor: default;
+  }
+
+  a {
+    cursor: default;
+  }
+
+  .nav-hamburger {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .nav-links {
+    display: none;
+    width: 100%;
+    order: 3;
+    padding: 8px 0 4px;
+    justify-content: center;
+    border-top: 1px solid #1a1a1a;
+    margin-top: 6px;
+    gap: 2px;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-inner {
+    flex-wrap: wrap;
+  }
+
+  .nav-search {
+    display: none;
+  }
+
+  .profile-header {
+    flex-direction: column;
+    gap: 4px;
+    padding: 12px 10px 0;
+  }
+
+  .profile-header h1 {
+    font-size: 28px;
+    letter-spacing: 2px;
+  }
+
+  .online-status {
+    padding-bottom: 8px;
+  }
+
+  .main-container {
+    flex-direction: column;
+    padding: 10px 10px 30px;
+  }
+
+  .left-col {
+    width: 100%;
+    min-width: unset;
+  }
+
+  .profile-pic-wrap {
+    max-width: 280px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .profile-gif-accent {
+    max-width: 280px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .right-col {
+    padding-left: 0;
+    margin-top: 12px;
+  }
+
+  .contact-actions a {
+    padding: 8px 10px;
+    font-size: 11px;
+  }
+
+  .player-btn {
+    width: 36px;
+    height: 36px;
+    font-size: 14px;
+  }
+
+  .cursor-trail {
+    display: none !important;
+  }
+
+  .sparkle-overlay {
+    display: none;
+  }
+
+  body::before {
+    display: none;
+  }
+
+  .blurb-gif {
+    max-width: 160px;
+  }
+}
+
+/* ========== RESPONSIVE: MOBILE ========== */
+
+@media (max-width: 520px) {
+  .left-col {
+    display: block;
+  }
+
+  .profile-pic-wrap {
+    max-width: 220px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .profile-header h1 {
+    font-size: 24px;
+  }
+
+  .nav-logo {
+    font-size: 20px;
+  }
+
+  .portfolio-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .top8-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .comment-avatar {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    font-size: 15px;
+  }
+
+  .section-body {
+    padding: 10px;
+  }
+
+  .blurb-text {
+    font-size: 11px;
+    line-height: 1.6;
+  }
+
+  .contact-actions a {
+    padding: 10px 12px;
+    font-size: 11px;
+  }
+
+  .interests-table td:first-child {
+    width: 55px;
+    padding-right: 6px;
+  }
+
+  .footer-bar {
+    padding: 14px 10px;
+    line-height: 2;
+  }
+
+  .footer-bar a {
+    padding: 2px 0;
+  }
+
+  .marquee-content {
+    font-size: 9px;
+  }
+
+  .add-comment input[type="text"],
+  .add-comment textarea {
+    font-size: 16px;
+    padding: 8px 10px;
+  }
+
+  .add-comment button {
+    padding: 8px 20px;
+    font-size: 11px;
+  }
+
+  .player-btn {
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+  }
+
+  .progress-wrap {
+    height: 10px;
+  }
+
+  .volume-slider {
+    height: 8px;
+  }
+}
